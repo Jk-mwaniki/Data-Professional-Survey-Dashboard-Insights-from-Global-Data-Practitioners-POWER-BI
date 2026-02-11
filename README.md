@@ -41,7 +41,7 @@ This project demonstrates my ability to:
 - Designing with decision-makers in mind clarity over complexity.  
 - Applying data storytelling principles to turn metrics into meaning.  
 
-## Impact & Takeaways
+## Impact and Takeaways
 
 Through this project, I strengthened my ability to:
 - Build end-to-end analytics workflows from raw data to insights.  
